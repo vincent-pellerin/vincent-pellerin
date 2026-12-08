@@ -2,40 +2,26 @@
 
 **AI Data Engineer** in Strasbourg, France (remote-friendly).
 
-I design and operate data and AI systems that run in production instead of
-staying demos: ELT pipelines, data acquisition platforms and agentic
-workflows, with the boring-but-essential discipline most AI POCs skip
-(tests, CI/CD, monitoring, API cost control).
+I build data and AI systems that run in production, and I evaluate what the AI part actually does. Three things, in this order: pipelines that feed the system, agents connected to real data, and measurement of whether the output can be trusted and whether anyone uses it.
 
-#### What's live right now
-- [jobs.vpdata.fr](https://jobs.vpdata.fr) - job aggregator: 14 platforms scraped daily, deduplicated, offers scored by an LLM, queryable through a local MCP server
-- [immostras.vpdata.fr](https://immostras.vpdata.fr) - real estate market monitoring (restricted access)
-- [portfolio.vpdata.fr](https://portfolio.vpdata.fr) - data & AI portfolio
+#### In production today
+- [jobs.vpdata.fr](https://jobs.vpdata.fr) - job market platform: 14 platforms scraped daily, dlt ingestion, dbt transformation (225 models), BigQuery and DuckDB, medallion architecture, public dashboard, MCP server so agents can query it
+- [portfolio.vpdata.fr](https://portfolio.vpdata.fr) - what I build and how, project by project
+- one restricted internal service (real estate monitoring), not a public demo
 
-#### Stack and tools
-[dlt](https://dlthub.com) · [dbt](https://www.getdbt.com) (500+ models) · [DuckDB](https://duckdb.org) · [BigQuery](https://cloud.google.com/bigquery) · [Airflow](https://airflow.apache.org) · [LangGraph](https://www.langchain.com/langgraph) · [FastAPI](https://fastapi.tiangolo.com) · [Docker](https://www.docker.com) · [GitHub Actions](https://github.com/features/actions)
+#### Stack
+Python · SQL · dlt · dbt (538 models) · DuckDB · BigQuery · Airflow · LangGraph · FastAPI · Docker · GitHub Actions · OpenTelemetry
 
-A growing share of my engineering is written with agentic coding tools: [opencode](https://opencode.ai) (main) and [Claude Code](https://claude.com/claude-code) - which, fittingly, is also what I study.
+#### How I work
+Tests before demos, CI on every push, cost caps applied in code, health checks and monitoring on anything that runs unattended, and an architecture README per project. A large share of my engineering is written with agentic coding tools (opencode, Claude Code), which is also what I study.
 
-#### Interests
-Ontology and knowledge graphs, agentic systems and agent development.
-I keep a close eye on agentic engineering research.
+#### How I work best
+One system, whole chain: ingestion, transformation, exposure, run. The lightweight stack lets me carry it end to end without a platform team, which is the shape of a small data/AI team or a first data hire.
 
-#### What makes me different
-Data engineering and AI engineering started as two separate careers; the
-boundary between them is where the most interesting work happens now.
-MIT Technology Review found data engineers' time on AI projects nearly
-doubled between 2023 and 2025 (19% to 37%), and hybrid titles like
-"AI Data Engineer" are showing up in job postings. I work at that seam:
-ELT pipelines that feed LLM-scored products, agentic workflows that query
-production databases through MCP servers. Everything I list above is
-live, tested, deployed and monitored - not a demo deck.
-
-#### A bit of background
-20 years of professional life before data: professional musician, arts
-organization management. Then I went all in on data and AI engineering.
+#### Background
+20 years of professional life before data: professional musician and arts-organization management. Then data and AI engineering, full time, on real projects and one paid client engagement.
 
 #### Find me
-- Portfolio: https://vincent-pellerin.github.io
+- Portfolio: https://portfolio.vpdata.fr
 - LinkedIn: https://linkedin.com/in/vincentpellerin-data
 - Email: vpellerindata@gmail.com
